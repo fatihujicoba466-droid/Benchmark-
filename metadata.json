@@ -1,0 +1,6 @@
+{
+  "name": "BenchLab",
+  "description": "Aplikasi Benchmark Android untuk menguji performa CPU, GPU 3D OpenGL ES, dan Stress Test dengan tema Dark Telemetry Lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

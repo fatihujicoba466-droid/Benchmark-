@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BenchLab</string>
+    <string name="app_subtitle">Laboratorium Performa CPU &amp; GPU</string>
+
+    <!-- Navigasi -->
+    <string name="nav_benchmark">Benchmark</string>
+    <string name="nav_stress">Stress Test</string>
+    <string name="nav_history">Riwayat</string>
+
+    <!-- Umum -->
+    <string name="btn_start_full">Mulai Benchmark Lengkap</string>
+    <string name="btn_test_cpu">Tes CPU</string>
+    <string name="btn_test_gpu">Tes GPU 3D</string>
+    <string name="btn_stop_test">Hentikan Pengujian</string>
+    <string name="btn_compare">Bandingkan</string>
+    <string name="btn_cancel_compare">Batal Bandingkan</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_view_detail">Lihat Detail</string>
+    <string name="btn_run_again">Uji Ulang</string>
+
+    <!-- Label Telemetri -->
+    <string name="telemetry_header">Telemetri Perangkat Real-Time</string>
+    <string name="label_cpu_cores">Core CPU</string>
+    <string name="label_ram">Memori RAM</string>
+    <string name="label_battery_temp">Suhu Baterai</string>
+    <string name="label_thermal_status">Status Termal</string>
+    <string name="label_gpu_renderer">Renderer GPU</string>
+    <string name="label_soc_arch">Arsitektur SoC</string>
+
+    <!-- Hasil & Skor -->
+    <string name="score_total">Skor Total</string>
+    <string name="score_single_core">Single-Core</string>
+    <string name="score_multi_core">Multi-Core</string>
+    <string name="score_gpu">Skor GPU 3D</string>
+    <string name="score_avg_fps">Rata-rata FPS</string>
+    <string name="score_low_fps">1% Low FPS</string>
+    <string name="score_stability">Stabilitas</string>
+    <string name="score_peak_temp">Suhu Puncak</string>
+
+    <!-- Stress Test -->
+    <string name="stress_title">Stress Test Ketahanan</string>
+    <string name="stress_subtitle">Uji beban CPU + GPU berkelanjutan untuk mendeteksi thermal throttling dan stabilitas FPS.</string>
+    <string name="stress_duration_label">Pilih Durasi Pengujian</string>
+    <string name="btn_start_stress">Mulai Stress Test</string>
+
+    <!-- Riwayat -->
+    <string name="history_title">Riwayat &amp; Perbandingan</string>
+    <string name="history_empty_title">Belum Ada Riwayat Pengujian</string>
+    <string name="history_empty_desc">Jalankan Benchmark CPU, GPU 3D, atau Stress Test untuk menyimpan skor dan membandingkan performa perangkat Anda.</string>
+    <string name="compare_hint">Pilih 2 sesi pengujian untuk membandingkan selisih skor dan FPS secara berdampingan.</string>
+</resources>
